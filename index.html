@@ -3,24 +3,32 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>CSV Viewer - Open CSV files online, privately</title>
     <meta
       name="description"
-      content="Fast, private, browser-based CSV viewer. Drag and drop a CSV file to view it instantly."
+      content="Free online CSV viewer. Drag and drop a CSV file to view, search and sort it instantly. Runs entirely in your browser — your data is never uploaded or stored."
     />
     <meta name="theme-color" content="#0f172a" />
-    <link rel="icon" href="/favicon.ico" />
-    <title>CSV Viewer - Open CSV files online</title>
-    <script>
-      ;(function () {
-        try {
-          var saved = localStorage.getItem('theme')
-          var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches
-          if (saved === 'dark' || (!saved && prefersDark)) {
-            document.documentElement.classList.add('dark')
-          }
-        } catch (e) {}
-      })()
-    </script>
+    <link rel="canonical" href="%VITE_SITE_URL%/" />
+
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="CSV Viewer" />
+    <meta property="og:title" content="CSV Viewer — Open CSV files online, privately" />
+    <meta
+      property="og:description"
+      content="Drag and drop a CSV file to view, search and sort it instantly. 100% in your browser, nothing is uploaded."
+    />
+    <meta property="og:url" content="%VITE_SITE_URL%/" />
+    <meta property="og:image" content="%VITE_SITE_URL%/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <script src="/theme-init.js"></script>
   </head>
   <body>
     <div id="app"></div>

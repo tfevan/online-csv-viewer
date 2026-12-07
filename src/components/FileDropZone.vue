@@ -69,6 +69,26 @@ function onChange(event: Event): void {
         {{ ACCEPTED_EXTENSIONS.join(', ') }} · up to {{ formatBytes(MAX_FILE_SIZE) }}
       </span>
 
+      <span
+        class="flex items-center gap-1.5 text-xs font-medium text-emerald-700 dark:text-emerald-400"
+      >
+        <svg
+          class="size-4"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          aria-hidden="true"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            d="M12 3 5 6v5c0 4.5 3 8.2 7 10 4-1.8 7-5.5 7-10V6l-7-3Z"
+          />
+        </svg>
+        Your file stays on your device. Nothing is uploaded or stored.
+      </span>
+
       <input id="csv-file-input" type="file" class="sr-only" :accept="accept" @change="onChange" />
     </label>
 

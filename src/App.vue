@@ -5,6 +5,7 @@ import CsvToolbar from '@/components/CsvToolbar.vue'
 import FileDropZone from '@/components/FileDropZone.vue'
 import { useCsvViewer } from '@/composables/useCsvViewer'
 import { useFileDrop } from '@/composables/useFileDrop'
+import AppFooter from '@/components/AppFooter.vue'
 
 const {
   file,
@@ -81,6 +82,8 @@ const { isDragging } = useFileDrop(open)
         <FileDropZone :is-dragging="isDragging" :error="error" @select="open" />
       </div>
     </main>
+
+    <AppFooter />
 
     <div
       v-if="isDragging && table"

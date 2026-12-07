@@ -22,4 +22,10 @@ describe('FileDropZone', () => {
 
     expect(wrapper.get('[role="alert"]').text()).toBe('The selected file is empty.')
   })
+
+  it('tells users that their file is never uploaded', () => {
+    const wrapper = mount(FileDropZone, { props: { isDragging: false, error: null } })
+
+    expect(wrapper.text()).toContain('Nothing is uploaded or stored')
+  })
 })
