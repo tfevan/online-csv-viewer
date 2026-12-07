@@ -1,8 +1,22 @@
 {
   "name": "vue-csv-viewer",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "Fast, private, browser-based CSV viewer built with Vue 3, TypeScript and Tailwind CSS.",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tfevan/online-csv-viewer.git"
+  },
+  "keywords": [
+    "csv",
+    "csv-viewer",
+    "vue",
+    "vue3",
+    "typescript",
+    "tailwindcss",
+    "vite",
+    "privacy"
+  ],
   "private": true,
   "type": "module",
   "scripts": {
@@ -17,6 +31,7 @@
     "lint": "run-s \"lint:*\"",
     "lint:oxlint": "oxlint . --fix",
     "lint:eslint": "eslint . --fix --cache",
+    "ci:lint": "oxlint . && eslint .",
     "format": "prettier --write .",
     "format:check": "prettier --check ."
   },
