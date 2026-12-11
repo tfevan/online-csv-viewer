@@ -2,6 +2,8 @@
   "name": "vue-csv-viewer",
   "version": "1.0.0",
   "description": "Fast, private, browser-based CSV viewer built with Vue 3, TypeScript and Tailwind CSS.",
+  "author": "Talha Faisal (https://talhaf.com)",
+  "homepage": "https://online-csv-viewer.talhaf.com",
   "license": "MIT",
   "repository": {
     "type": "git",

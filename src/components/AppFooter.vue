@@ -29,7 +29,19 @@ const year = new Date().getFullYear()
             Learn more
           </span>
         </span>
-        <span>&copy; {{ year }} CSV Viewer</span>
+        <span class="flex flex-wrap items-center gap-x-3">
+          <span>
+            <span class="mr-1">&copy;</span>
+            <a
+              href="https://talhaf.com/?ref=online-csv-viewer.talhaf.com"
+              target="_blank"
+              rel="author noopener"
+              class="font-medium text-indigo-600 hover:underline dark:text-indigo-400"
+              >Talha Faisal</a
+            >
+            <span class="ml-1">{{ year }}</span>
+          </span>
+        </span>
       </summary>
 
       <div class="mt-3 max-w-3xl space-y-2 leading-relaxed" data-testid="privacy-details">
