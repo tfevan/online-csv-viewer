@@ -4,34 +4,94 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-    <title>CSV Viewer - Open CSV files online, privately</title>
+    <!-- Primary SEO -->
+    <title>Online CSV Viewer - Open, Search &amp; Sort CSV Files Privately</title>
     <meta
       name="description"
-      content="Free online CSV viewer. Drag and drop a CSV file to view, search and sort it instantly. Runs entirely in your browser — your data is never uploaded or stored."
+      content="Free online CSV viewer. Drag and drop a CSV file to view, search and sort it instantly. Your file never leaves your browser — nothing is uploaded or stored."
     />
-    <meta name="theme-color" content="#0f172a" />
+    <meta
+      name="keywords"
+      content="csv viewer, online csv viewer, open csv file, view csv online, csv reader, csv file viewer, tsv viewer, private csv viewer"
+    />
+    <meta name="author" content="Talha Faisal" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
     <link rel="canonical" href="%VITE_SITE_URL%/" />
+    <link rel="sitemap" type="application/xml" href="/sitemap.xml" />
 
+    <!-- Browser / privacy -->
+    <meta name="theme-color" content="#0f172a" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="referrer" content="no-referrer" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="icon" href="/favicon.ico" sizes="48x48" />
 
+    <!-- Open Graph -->
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="CSV Viewer" />
-    <meta property="og:title" content="CSV Viewer — Open CSV files online, privately" />
+    <meta property="og:locale" content="en_US" />
+    <meta
+      property="og:title"
+      content="Online CSV Viewer — Open, Search &amp; Sort CSV Files Privately"
+    />
     <meta
       property="og:description"
-      content="Drag and drop a CSV file to view, search and sort it instantly. 100% in your browser, nothing is uploaded."
+      content="Drag and drop a CSV file to view, search and sort it instantly. 100% in your browser — nothing is uploaded or stored."
     />
     <meta property="og:url" content="%VITE_SITE_URL%/" />
     <meta property="og:image" content="%VITE_SITE_URL%/og-image.png" />
+    <meta property="og:image:type" content="image/png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="CSV Viewer: open CSV files instantly, 100% private, nothing leaves your browser."
+    />
+
+    <!-- Twitter / X -->
     <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Online CSV Viewer — Open, Search &amp; Sort CSV Files Privately"
+    />
+    <meta
+      name="twitter:description"
+      content="Drag and drop a CSV file to view, search and sort it instantly. 100% in your browser — nothing is uploaded or stored."
+    />
+    <meta name="twitter:image" content="%VITE_SITE_URL%/og-image.png" />
+    <meta
+      name="twitter:image:alt"
+      content="CSV Viewer: open CSV files instantly, 100% private, nothing leaves your browser."
+    />
+
+    <!-- Structured data (not executed, so allowed by the strict CSP) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "CSV Viewer",
+        "url": "%VITE_SITE_URL%/",
+        "description": "Free online CSV viewer. Drag and drop a CSV file to view, search and sort it instantly. Runs entirely in your browser; files are never uploaded or stored.",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Any",
+        "browserRequirements": "Requires a modern browser with JavaScript enabled",
+        "inLanguage": "en",
+        "isAccessibleForFree": true,
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "author": { "@type": "Person", "name": "Talha Faisal", "url": "https://talhaf.com" }
+      }
+    </script>
 
     <script src="/theme-init.js"></script>
   </head>
   <body>
     <div id="app"></div>
+    <noscript>
+      <p style="padding: 2rem; font-family: sans-serif">
+        CSV Viewer needs JavaScript to open CSV files in your browser. Your files are never uploaded
+        or stored.
+      </p>
+    </noscript>
     <script type="module" src="/src/main.ts"></script>
   </body>
 </html>

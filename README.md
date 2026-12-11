@@ -10,7 +10,7 @@
 A fast, private, browser-based CSV viewer. Drag and drop a file and it opens instantly — no
 upload, no sign-up, no server.
 
-**Live demo: https://csv.example.com**
+**Live demo: https://online-csv-viewer.talhaf.com**
 
 ![CSV Viewer showing a 100,000-row file](docs/screenshot-light.png)
 

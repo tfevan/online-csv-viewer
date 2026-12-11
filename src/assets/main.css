@@ -1,5 +1,6 @@
 @import 'tailwindcss';
 
+/* Class-based dark mode, toggled via the `dark` class on <html>. */
 @custom-variant dark (&:where(.dark, .dark *));
 
 @theme {
@@ -9,6 +10,12 @@
 @layer base {
   html {
     @apply antialiased;
+  }
+
+  /* Tailwind v4 resets buttons to the default cursor; restore the pointer for enabled ones. */
+  button:not(:disabled),
+  [role='button']:not(:disabled) {
+    cursor: pointer;
   }
 
   body {

@@ -17,4 +17,21 @@ describe('AppFooter', () => {
     expect(details).toContain('never uploaded, stored, logged or shared')
     expect(details).toContain('theme choice')
   })
+
+  it('shows the copyright notice with the author name and year', () => {
+    const wrapper = mount(AppFooter)
+    const year = new Date().getFullYear()
+
+    expect(wrapper.text()).toMatch(new RegExp(`©\\s*Talha Faisal\\s*${year}`))
+  })
+
+  it('links the author name to their website', () => {
+    const wrapper = mount(AppFooter)
+    const link = wrapper.get('a[href^="https://talhaf.com"]')
+
+    expect(link.text()).toBe('Talha Faisal')
+    expect(link.attributes('href')).toContain('ref=online-csv-viewer.talhaf.com')
+    expect(link.attributes('target')).toBe('_blank')
+    expect(link.attributes('rel')).toContain('noopener')
+  })
 })
