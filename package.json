@@ -38,7 +38,7 @@
     "format:check": "prettier --check ."
   },
   "dependencies": {
-    "@tanstack/vue-virtual": "^3.13.58",
+    "@tanstack/vue-virtual": "^3.13.60",
     "papaparse": "^5.7.1",
     "vue": "^3.5.42"
   },
